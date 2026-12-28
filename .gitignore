@@ -1,0 +1,7 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.nuvolos/
+.DS_Store
